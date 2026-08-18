@@ -4,6 +4,8 @@ This example shows how to get **AI transcripts of LinkedIn videos** — with the
 
 LinkedIn offers no transcript download and no API that returns spoken content, so video is the one part of the platform that stays invisible to search and analysis. This makes it text.
 
+![LinkedIn video transcript scraper results](./linkedin_transcript_results.png)
+
 ## What this example does
 
 - Calls the `piotrv1001/linkedin-video-transcript-scraper` actor with your input

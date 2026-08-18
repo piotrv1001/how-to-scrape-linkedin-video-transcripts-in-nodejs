@@ -1,0 +1,72 @@
+[
+    {
+        "activityId": "7494187339938729985",
+        "postUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7494187339938729985/",
+        "postedAt": "2026-08-15T00:24:57.084Z",
+        "discoveredVia": "company/ted-conferences",
+        "authorName": "TED Conferences",
+        "authorUrl": "https://www.linkedin.com/company/ted-conferences",
+        "authorFollowers": 24535750,
+        "headline": "What if your creativity came from something other than yourself?",
+        "text": "What if your creativity came from something other than yourself? \"Eat, Pray, Love\" author Elizabeth Gilbert explores a different way to think about your artistic \"genius\": http://t.ted.com/gAI7McG",
+        "likeCount": 680,
+        "commentCount": 29,
+        "hasVideo": true,
+        "videoUrl": "https://dms.licdn.com/playlist/vid/v2/D4E10AQEvoVJYM5MJTw/mp4-360p-30fp-crf28/B4EaACzkkeJ8Bg/0/1786753483424",
+        "videoQuality": "mp4-360p-30fp-crf28",
+        "thumbnailUrl": "https://media.licdn.com/dms/image/v2/D4E10AQEvoVJYM5MJTw/videocover-high/B4EaACzkkeJ8Ao/0/1786753476022",
+        "durationSeconds": 129.92,
+        "transcript": "Ancient Greece and ancient Rome, people did not happen to believe that creativity came from human beings back then. People believed that creativity was this divine attendant spirit that came to human beings from some distant and unknowable source for distant and unknowable reasons. The Romans called that sort of disembodied creative spirit a genius.",
+        "transcriptLanguage": "en",
+        "transcriptConfidence": 0.994,
+        "transcriptParagraphs": [
+            {
+                "text": "Ancient Greece and ancient Rome, people did not happen to believe that creativity came from human beings back then.",
+                "start": 0.08,
+                "end": 6.72,
+                "speaker": 0
+            },
+            {
+                "text": "People believed that creativity was this divine attendant spirit that came to human beings from some distant and unknowable source for distant and unknowable reasons.",
+                "start": 6.96,
+                "end": 15.44,
+                "speaker": 0
+            }
+        ]
+    },
+    {
+        "activityId": "7494825757366665217",
+        "postUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7494825757366665217/",
+        "postedAt": "2026-08-16T18:41:47.659Z",
+        "discoveredVia": "company/ted-conferences",
+        "authorName": "TED Conferences",
+        "authorUrl": "https://www.linkedin.com/company/ted-conferences",
+        "authorFollowers": 24535726,
+        "headline": "If you chose your last vacation spot based on social media, you may be part of the overtourism problem.",
+        "text": "If you chose your last vacation spot based on social media, you may be part of the overtourism problem. Here's how to avoid it next time: http://t.ted.com/qei2AWi",
+        "likeCount": 157,
+        "commentCount": 6,
+        "hasVideo": true,
+        "videoUrl": "https://dms.licdn.com/playlist/vid/v2/D4E10AQHkPvLmR2Nxyw/mp4-360p-30fp-crf28/B4EaACzkkeJ8Cq/0/1786751122901",
+        "videoQuality": "mp4-360p-30fp-crf28",
+        "thumbnailUrl": "https://media.licdn.com/dms/image/v2/D4E10AQHkPvLmR2Nxyw/videocover-high/B4EaACzkkeJ8Dd/0/1786751118440",
+        "durationSeconds": 199.4,
+        "transcript": "Overtourism isn't caused by people travelling more. It's caused by everyone travelling to the same twelve places at the same time of year, and social media is what decides which twelve.",
+        "transcriptLanguage": "en",
+        "transcriptConfidence": 0.991,
+        "transcriptParagraphs": [
+            {
+                "text": "Overtourism isn't caused by people travelling more.",
+                "start": 0.08,
+                "end": 3.44,
+                "speaker": 0
+            },
+            {
+                "text": "It's caused by everyone travelling to the same twelve places at the same time of year, and social media is what decides which twelve.",
+                "start": 3.6,
+                "end": 10.16,
+                "speaker": 0
+            }
+        ]
+    }
+]

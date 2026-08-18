@@ -1,0 +1,26 @@
+{
+  "name": "how-to-scrape-linkedin-video-transcripts-in-nodejs",
+  "version": "1.0.0",
+  "description": "Example Node.js project showing how to get AI transcripts of LinkedIn videos, with full post data, using an Apify actor.",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "keywords": [
+    "linkedin",
+    "video-transcript",
+    "transcription",
+    "speech-to-text",
+    "social-media",
+    "scraper",
+    "apify",
+    "nodejs",
+    "web-scraping"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "apify-client": "^2.10.0",
+    "dotenv": "^16.4.5"
+  }
+}
